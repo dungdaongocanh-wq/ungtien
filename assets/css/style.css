@@ -1,0 +1,75 @@
+/* =======================================
+   UNGTIEN - Custom Styles
+======================================= */
+
+/* Dòng đã duyệt: xanh nhạt, mờ đi */
+.row-approved {
+    background-color: #d1f2d1 !important;
+    opacity: 0.75;
+}
+.row-approved input,
+.row-approved select {
+    background-color: #e8f5e8 !important;
+    color: #2d6a2d !important;
+    pointer-events: none;
+    border-color: #a8d5a8 !important;
+}
+
+/* Dòng chưa duyệt: hồng nhạt */
+.row-draft {
+    background-color: #fff0f3 !important;
+}
+
+/* Admin override - cho phép sửa dù đã duyệt */
+.admin-edit .row-approved input,
+.admin-edit .row-approved select {
+    pointer-events: auto !important;
+}
+
+/* Table input gọn */
+#entryTable input.form-control,
+#entryTable select.form-select {
+    padding: 2px 4px;
+    font-size: 12px;
+    height: 28px;
+    border-radius: 3px;
+}
+
+/* Sticky header */
+.sticky-top th {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #212529;
+}
+
+/* Navbar active */
+.navbar .nav-link.active {
+    font-weight: bold;
+    background: rgba(255,255,255,0.15);
+    border-radius: 6px;
+}
+
+/* Toast */
+.alert.position-fixed {
+    min-width: 250px;
+    font-size: 14px;
+}
+
+/* Bảng kê tuần */
+.bangke-header {
+    background: linear-gradient(135deg, #1a73e8, #0d47a1);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Dashboard cards */
+.stat-card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 2px 12px rgba(0,0,0,.08);
+    transition: transform .2s;
+}
+.stat-card:hover { transform: translateY(-3px); }
